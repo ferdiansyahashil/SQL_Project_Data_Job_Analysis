@@ -52,7 +52,7 @@ Here's the breakdown of the top data analyst jobs:
 - **Diverse Employers:** Companies like SmartAsset, Meta, and AT&T are among those offering high salaries, showing a broad interest across different industries.
 - **Job Hierarchy Affects Income:** Significant salary increases in the data analyst career path occur as you move from technical role to strategic leadership or high-level technical expertise.
 
-![Top Paying Jobs](assets\top_paying_jobs.png)
+![Top Paying Jobs](assets/top_paying_jobs.png)
 *Bar Graph visualizing the salary for the top 10 salaries for data analyst; Google Gemini generated this graph from my SQL query results*
 
 ### 2. Skills For Top Paying Jobs
