@@ -96,7 +96,7 @@ Here's the breakdown of the most demanded skills for the top 10 highest paying d
 
 The core foundation for high-paying data roles centers on database management, analytical programming/data processing and data visualization. Other skills like **R**, **Snowflake**, **Pandas** and **Excel** show varying degrees of demand.
 
-![Top Paying Jobs Skills](assets\top_paying_jobs_skills.png)
+![Top Paying Jobs Skills](assets/top_paying_jobs_skills.png)
 *Bar Graph visualizing the count of skills for the top 10 paying jobs for data analyst; Google Gemini generated this graph from my SQL query results*
 
 ### 3. In-Demand Skills for Data Analysts
